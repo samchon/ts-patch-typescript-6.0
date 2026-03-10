@@ -1,0 +1,27 @@
+{
+  "name": "ts-patch-typescript-6.0",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "prepare": "ts-patch install",
+    "build": "tsc",
+    "start": "node bin"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/samchon/ts-patch-typescript-6.0"
+  },
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/samchon/ts-patch-typescript-6.0/issues"
+  },
+  "homepage": "https://github.com/samchon/ts-patch-typescript-6.0#readme",
+  "devDependencies": {
+    "ts-patch": "^3.3.0",
+    "typescript": "^6.0.0-beta"
+  },
+  "dependencies": {
+    "typia": "^11.0.3"
+  }
+}
