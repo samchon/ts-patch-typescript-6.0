@@ -19,9 +19,9 @@
   "homepage": "https://github.com/samchon/ts-patch-typescript-6.0#readme",
   "devDependencies": {
     "ts-patch": "^3.3.0",
-    "typescript": "^6.0.0-beta"
+    "typescript": "^6.0.2"
   },
   "dependencies": {
-    "typia": "^11.0.3"
+    "typia": "^12.0.1"
   }
 }
